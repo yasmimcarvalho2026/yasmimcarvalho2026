@@ -1,16 +1,22 @@
-## Hi there 👋
+# Olá! 👋
 
-<!--
-**yasmimcarvalho2026/yasmimcarvalho2026** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Meu nome é **Yasmim Carvalho dos Santos**.
 
-Here are some ideas to get you started:
+🎓 Estudante de Bacharelado em Ciência da Computação na UNINORTE.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Manaus – AM, Brasil.
+
+Tenho interesse na área de tecnologia. Estou em constante aprendizado, buscando desenvolver meus conhecimentos e adquirir experiência por meio de projetos acadêmicos e pessoais.
+
+## 🎯 Objetivo
+
+Desenvolver minhas habilidades na área de tecnologia, participar de projetos e crescer profissionalmente.
+
+## 💻 Projetos
+
+Em breve, compartilharei aqui meus projetos acadêmicos e pessoais.
+
+## 📫 Contato
+
+- **E-mail:** yasmimsantos06112006@gmail.com
+- **GitHub:** [@yasmimcarvalho2026](https://github.com/yasmimcarvalho2026)
