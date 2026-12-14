@@ -10,7 +10,7 @@ Tenho interesse na área de tecnologia. Estou em constante aprendizado, buscando
 
 ## 🎯 Objetivo
 
-Desenvolver minhas habilidades na área de tecnologia, participar de projetos e crescer profissionalmente.
+Desenvolvar minhas habilidades na área de tecnologia, participar de projetos e crescer profissionalmente.
 
 ## 💻 Projetos
 
